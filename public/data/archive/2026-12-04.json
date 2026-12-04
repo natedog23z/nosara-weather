@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-04",
+  "location": "Nosara, Guanacaste, Costa Rica",
+  "timezone": "America/Costa_Rica",
+  "updatedLocal": "Friday 4 Dec 2026, ~6:15 a.m. CST",
+  "takeaway": "A short, showery wobble this weekend, then back to hot, dry and windy for the rest of the two weeks. Costa Rica's weather service (IMN) says more moisture arrives today: Guanacaste starts clear and breezy, but a few isolated downpours are possible late today, and showers on the Pacific coast could carry into tonight. The models keep light showers around the Nicoya coast Friday night through Sunday, heaviest in the US models. Surf winds: the morning trade-wind offshore holds today, but the marine forecast now has a light west (onshore) breeze off Nicoya tonight through Sunday, so Saturday and Sunday sessions may be bumpier. Offshore mornings return Monday, and IMN still calls for very dry weeks on the North Pacific through Christmas.",
+  "periods": [
+    {
+      "label": "Days 1–3 (Fri Dec 4 – Sun Dec 6)",
+      "pattern": "The trade winds keep blowing hard across northern Costa Rica, but extra moisture is moving in. IMN has the North Pacific clear and windy at dawn, partly cloudy through the day with drizzle possible in the hills, then partly cloudy to cloudy tonight with possible rain or downpours. IMN says a few isolated downpours could reach the North Pacific late today and rain near the Pacific coast could last into the night. Offshore, the marine forecast has scattered showers today through Saturday night, with a few thunderstorms Saturday. On the model maps, the US ensemble puts roughly 5–8 mm a day on the Nicoya coast from today through Sunday. The European and AI ensembles show only about 2–5 mm a day. The heavier rain stays well offshore to the south.",
+      "confidence": "High on a hot, mostly dry morning today. Moderate on showers tonight, since IMN mentions them. Low to moderate on weekend amounts: the US models are wetter than the others.",
+      "implications": "This morning is sunny and hot, about 34°C at Nicoya and 34°C at Puntarenas (low 30s at the beach), 22–23°C at night. Expect more clouds this afternoon and a chance of a passing downpour this evening or tonight. Saturday and Sunday: partly cloudy and warm with a chance of a shower or two, more likely late in the day or at night. It's not a washout, so keep plans and have a backup for an hour or so. It's still windy and dry between showers, so fire risk stays high."
+    },
+    {
+      "label": "Days 4–7 (Mon Dec 7 – Thu Dec 10)",
+      "pattern": "The trade winds strengthen again. The Papagayo marine forecast ramps up to 20–30 knots Monday through Tuesday night, with 7–11 ft wind seas in the gulf by Tuesday night. All the models keep east wind over Costa Rica. The US ensemble keeps a little shower activity near the coast Monday, then dries out. The European and AI ensembles are nearly dry over Nicoya from Monday on.",
+      "confidence": "Moderate to high. Dry and windy is the main call.",
+      "implications": "Mostly sunny, windy and hot. A stray shower is possible Monday, then dry. Good days for outdoor plans, best early and late. Rough water north toward Papagayo, especially Tuesday."
+    },
+    {
+      "label": "Days 8–15 (Fri Dec 11 – Fri Dec 18)",
+      "pattern": "East wind holds through mid-December in the ensembles, and the rain maps are dry to nearly dry over Nicoya. IMN's monthly outlook (Dec 7 – Jan 3) is unchanged and very dry on the North Pacific: 0–50 mm for Dec 7–13 and 0–35 mm for Dec 14–20. It runs 3–3.5°C hotter than normal, with moderate wind the first week and very light wind after that, plus a dry air mass. IMN rates the uncertainty as very low.",
+      "confidence": "High on dry. Moderate on when the wind eases.",
+      "implications": "Dry season in full swing: sunny, hot and dusty. Hotter than usual for December, so plan midday shade and drink water. If the wind eases after about Dec 13 as IMN expects, afternoons may feel hotter and stickier."
+    }
+  ],
+  "surfWinds": {
+    "regime": "Mixed this weekend, then Caribbean trade offshore. The trade winds (northeast to east) keep blowing offshore at Nosara this morning, and again from Monday. But the marine forecast for the waters off Nicoya and south has a light Pacific west to southwest breeze (about 10 knots) this afternoon, tonight, Saturday afternoon and much of Sunday. That's onshore at Nosara and would chop up the faces. It's not a full Pacific onshore pattern, since the Papagayo trades stay strong just to the north.",
+    "detail": "The marine forecast (12:41 a.m. Pacific time, 2:41 a.m. Costa Rica time) has northeast to east winds of 15–25 knots in Papagayo through the weekend, building to 25–30 knots by Tuesday night. Off Nicoya and to the south: light and variable this morning, southwest 10 knots this afternoon, west 10 knots tonight, light and variable Saturday morning turning west 10 knots in the afternoon, southwest to west 10 knots Saturday night and Sunday, then light and variable Sunday night and Monday. Swell (open-ocean numbers, not beach heights): south to southwest 4–6 ft at 16 seconds today, 15 seconds tonight, 14 seconds Saturday, then shorter (11–12 seconds) Sunday and Monday with a west angle. Nicaragua should stay offshore all day through Tuesday, so it's a good sign for Nosara morning quality on most days, but it doesn't mean Nosara stays offshore all day. This weekend, the onshore breeze from the south is the risk to Nosara.",
+    "bestWindows": "Fri Dec 4: dawn to mid-morning, before the afternoon southwest breeze. Still long-period south-southwest swell (16 seconds), so it's the pick. Sat Dec 5: early only, before the west breeze builds in the afternoon; may already be bumpy after a west breeze overnight. Sun Dec 6: dawn check, but the southwest to west breeze is forecast much of the day. Mon Dec 7 – Tue Dec 8: early mornings, offshore back, smaller and shorter-period swell. Dec 9–18: early mornings while the trades hold.",
+    "confidence": "High on a clean dawn today. Moderate on the weekend west breeze (light winds near Nosara are hard to call). High on offshore returning Monday."
+  },
+  "gyreWatch": {
+    "status": "Not expected. Watch only, low chance. No prolonged rainy spell expected in Nosara.",
+    "possibleTiming": "At most, a showery stretch from tonight through Sunday (Dec 4–6), mainly in the evenings and at night. Not a multi-day soaker. The US hurricane center expects no storm formation (its last regular outlook of the season was Nov 30). The global tropics outlook only mentions a low chance of a weak system far out in the Pacific and another south of Mexico late this week, nowhere near Costa Rica.",
+    "supporting": "IMN's daily forecast says moisture increases today, with possible downpours on the North Pacific late in the day and coastal rain into the night. IMN's new weekly outlook (Dec 3–7) calls for afternoon thunderstorms near the Pacific coast and mountains. The marine forecast has scattered showers and a few thunderstorms offshore through Saturday night, plus a light west to southwest breeze off Nicoya. The US ensemble keeps about 5–8 mm a day on the Nicoya coast through Sunday, and the European ensemble shows a weak low just off southern Costa Rica and Panama around Saturday evening.",
+    "conflicting": "Every ensemble keeps east wind over Costa Rica through mid-December, so nothing sets up a steady southwest flow to feed a long rainy spell. The lows on the maps are weak and stay offshore. The European and AI ensembles show only light amounts and dry out by Monday. IMN's monthly outlook is very dry on the North Pacific for three weeks. The global tropics outlook expects below-normal rain in the northern Pacific with a very strong El Niño in place."
+  },
+  "whatChanged": "IMN now mentions possible downpours on the North Pacific late today and tonight; yesterday its forecast was clear for Guanacaste. The weekend shower chance now stretches through Sunday instead of ending Saturday, still light. The onshore risk for surf grew: the marine forecast now has a light southwest to west breeze off Nicoya this afternoon, tonight, Saturday afternoon and Sunday (yesterday it was only late Friday night into Saturday). The Papagayo trades now build to 25–30 knots by Tuesday night. IMN's weekly outlook updated to Dec 3–7, and its monthly outlook and the global tropics outlook are unchanged. Nicoya's high is about the same (34°C).",
+  "practical": "Surf this morning, early. For the weekend, surf at first light and expect bumpier sessions; Monday brings clean mornings back. Keep an umbrella or rain jacket handy this evening through Sunday, but don't cancel plans. Otherwise, plan outdoor activities early or late and use midday for shade. It's still dry and windy between showers, so no burning. Boats and paddlers: rough water north toward Papagayo, getting rougher Monday to Tuesday.",
+  "alerts": [
+    {
+      "name": "IMN daily forecast Fri Dec 4: increasing moisture; isolated downpours possible on the North Pacific late in the day, coastal rain could continue into the night",
+      "url": "https://www.imn.ac.cr/web/imn/reporte-pronostico-regional"
+    },
+    {
+      "name": "NHC Papagayo: strong NE–E trades 15–25 kt through the weekend, 25–30 kt by Tue night; wind seas 7–11 ft in the gulf (no gale warning)",
+      "url": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml"
+    },
+    {
+      "name": "IMN latest aviso Wed Dec 2: localized downpours on the Central and South Pacific (not Guanacaste); none newer",
+      "url": "https://www.imn.ac.cr/web/imn/avisos-meteorologicos"
+    }
+  ],
+  "sources": [
+    {
+      "name": "IMN regional forecast (Dec 4)",
+      "url": "https://www.imn.ac.cr/web/imn/reporte-pronostico-regional"
+    },
+    {
+      "name": "IMN weekly outlook (Dec 3–7)",
+      "url": "https://www.imn.ac.cr/web/imn/tendencia-semanal"
+    },
+    {
+      "name": "IMN sub-seasonal outlook (Dec 7–Jan 3)",
+      "url": "https://www.imn.ac.cr/pronostico-subestacional"
+    },
+    {
+      "name": "IMN avisos (latest Dec 2)",
+      "url": "https://www.imn.ac.cr/web/imn/avisos-meteorologicos"
+    },
+    {
+      "name": "NHC East Pacific Tropical Weather Outlook (10 p.m. PST Nov 30, last regular outlook of the season)",
+      "url": "https://www.nhc.noaa.gov/text/MIATWOEP.shtml"
+    },
+    {
+      "name": "NHC East Pacific 7-day outlook graphic",
+      "url": "https://www.nhc.noaa.gov/xgtwo/two_pac_7d0.png"
+    },
+    {
+      "name": "NHC Offshore Waters OFFPZ8 / PMZ113 Papagayo, PMZ115 (12:41 a.m. PST Dec 4)",
+      "url": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml"
+    },
+    {
+      "name": "NOAA CPC Global Tropics Hazards (Dec 1)",
+      "url": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghazards/index.php"
+    },
+    {
+      "name": "Tropical Tidbits model maps (00z Dec 4)",
+      "url": "https://www.tropicaltidbits.com/analysis/models/"
+    }
+  ],
+  "modelsInspected": [
+    "GEFS mean 00z Dec 4: 850 hPa wind/MSLP (f000–f336) and 24-h precip (f024–f360), East Pacific; Nicoya zoom f024–f096",
+    "ECMWF EPS mean 00z Dec 4: 850 hPa wind/MSLP (f000–f336) and 24-h precip (f024–f360); Nicoya zoom f024–f096",
+    "AIFS-ENS mean 00z Dec 4: 24-h precip (f024–f360); Nicoya zoom f024–f096",
+    "GFS deterministic 00z Dec 4: 24-h precip, Nicoya zoom f024–f096 (context)",
+    "ECMWF deterministic 00z Dec 4: 24-h precip, Nicoya zoom f024–f096 (context)"
+  ]
+}
