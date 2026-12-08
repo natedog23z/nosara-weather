@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-08",
+  "location": "Nosara, Guanacaste, Costa Rica",
+  "timezone": "America/Costa_Rica",
+  "updatedLocal": "2026-12-08T06:15:00-06:00",
+  "takeaway": "Another sunny, hot and very windy day, and the dry spell holds for the next two weeks. Costa Rica's weather service (IMN) has Guanacaste clear to partly cloudy with strong gusts today, up to about 90 km/h in the far north of the country, and highs near 35°C at Nicoya and 36°C at Liberia. A cold front on the Caribbean side brings a stronger wind push Friday through the weekend, with rain over there, not here. The models give Nosara only traces of rain. Surf winds: offshore trades stay in charge all week, so early mornings should be clean.",
+  "periods": [
+    {
+      "label": "Days 1–3 (Tue Dec 8 – Thu Dec 10)",
+      "pattern": "Strong trade winds and very dry air across Costa Rica. IMN has the North Pacific with few clouds and strong gusts this morning, then clear and windy through tonight. The Papagayo marine forecast has 20–25 knots offshore today through Wednesday, easing a little to 15–20 knots Wednesday night and Thursday. Showers stay far to the south, over the ocean off Panama and Colombia. The rain maps give Nosara only traces.",
+      "implications": "Sunny, hot, windy and dusty. Highs near 35°C at Nicoya (low 30s at the beach), lows around 22°C. Gusts can be strong on hills and ridges, so tie down loose things. Good outdoor days, best early or late. Dry and windy means high fire risk, so no burning.",
+      "confidence": "High."
+    },
+    {
+      "label": "Days 4–7 (Fri Dec 11 – Mon Dec 14)",
+      "pattern": "IMN's weekly outlook has a cold front crossing the Caribbean from Friday into the weekend. That brings more clouds and rain to the Caribbean side, the northern plains and the north and east edges of the Central Valley, and stronger trades, with gusts over 80 km/h in the mountains. The marine forecast has Papagayo back to 20–25 knots Thursday night through Saturday, and up to 25 knots in the gulf Saturday night. All the models put the heaviest rain on the Caribbean coast Friday to Sunday. The mountains block it and the Pacific side stays dry. Near Nosara, the European ensemble's wettest day reads only about 4 mm (under a quarter inch) in the 24 hours to Saturday evening, read off the map, and the others show traces.",
+      "implications": "Mostly sunny, windy and hot in Nosara, possibly with a few more passing clouds over the weekend. If you're heading to the Caribbean side or the northern plains, pack rain gear. Rough water toward Papagayo, so be careful on boats.",
+      "confidence": "High on dry at Nosara. Moderate on how strong the weekend wind gets."
+    },
+    {
+      "label": "Days 8–15 (Tue Dec 15 – Tue Dec 22)",
+      "pattern": "The ensembles keep east wind over Costa Rica, lighter around Dec 14–16, then possibly picking up again around Dec 18 in the US model. The European ensemble shows a weak low well south near Panama around Dec 15, nothing near Guanacaste. The rain maps stay at traces or nothing for Nosara. IMN's monthly outlook is unchanged and very dry for the North Pacific: 0–35 mm for Dec 14–20 and 0–35 mm for Dec 21–27, with temperatures 3–3.5°C above normal. IMN expects very light wind and dry air in the second week, but the models keep some trade wind.",
+      "implications": "Classic dry season: sunny, hot and dusty, hotter than a normal December. If the wind eases, afternoons will feel hotter, so plan midday shade and drink plenty of water.",
+      "confidence": "High on dry. Moderate to low on how much the wind eases, since IMN and the models disagree."
+    }
+  ],
+  "surfWinds": {
+    "regime": "Caribbean trade offshore, strongest in the mornings. Northeast to east trades are blowing hard through Papagayo just north of us, and that's offshore at Nosara. Near Nicoya the marine forecast has a light east breeze today, then mostly calm to light winds through Saturday. Calm near the coast is not the same as glassy offshore, though: afternoon sea breezes can add texture, and the forecast shows a light west to northwest breeze offshore late Wednesday night, which could add a little texture early Thursday. Mornings are the safe bet.",
+    "detail": "Marine forecast (issued 3:49 a.m. Costa Rica time): Papagayo northeast to east 20–25 knots today through Wednesday, 15–20 knots Wednesday night and Thursday, then 20–25 knots Thursday night through Saturday and up to 25 knots in the gulf Saturday night. Off Nicoya and south: east 10 knots today, calm to light tonight, northeast 10 knots Wednesday morning becoming calm, a light west-northwest breeze late Wednesday night, then calm Thursday through Saturday. Swell (open-ocean numbers, not beach heights): 3–5 ft at 13 seconds today, 4–6 ft southwest at 14 seconds Wednesday, shorter 11 seconds Thursday, 5–7 ft southwest at 11 seconds Friday, then 4–6 ft southwest to west at 11 seconds Saturday. Nicaragua should stay offshore all day through at least Saturday. That's a good sign for morning quality at Nosara, but it doesn't mean Nosara stays offshore all day.",
+    "bestWindows": "Tue Dec 8: dawn to late morning, offshore trades and a 13-second swell. Wed Dec 9: dawn to late morning, likely the pick of the week with a bit more size on a longer 14-second southwest swell and the trades still strong. Thu Dec 10: early morning, but watch for a little texture from the light west breeze overnight. Fri Dec 11 – Sat Dec 12: early mornings with the trades strengthening again; more size but shorter period.",
+    "confidence": "High on clean early mornings most of the week. Moderate on how long the offshore holds into the afternoon at the beach, and on early Thursday."
+  },
+  "gyreWatch": {
+    "status": "Not expected. Watch only, low chance. No prolonged rainy spell in sight for Nosara.",
+    "possibleTiming": "Nothing organized in the next two weeks. The European ensemble shows a weak low near Panama around Dec 15, too far south and too weak to matter for Guanacaste. The US hurricane center's regular outlooks ended Nov 30.",
+    "supporting": "Showers and storms keep firing over the ocean well to the south, off Panama and Colombia, and IMN says isolated afternoon downpours are possible on the Central and South Pacific. The weak low near Panama is worth a glance in coming days.",
+    "conflicting": "IMN's daily forecast has Guanacaste clear and windy, with a stronger wind push this weekend. Every ensemble keeps east wind over Costa Rica for two weeks, so nothing sets up the steady southwest flow a long rainy spell needs. The rain maps give Nosara only traces. IMN's monthly outlook is very dry for the North Pacific for three weeks and sees no extreme events this week. The global tropics outlook (from Dec 1) expects below-normal rain over the northern Pacific, with a very strong El Niño in place."
+  },
+  "whatChanged": "Much the same, with the windy stretch running a bit longer. Papagayo's strong trades now last through Saturday night instead of ending Friday night. IMN's new weekly outlook confirms the cold front Friday into the weekend, with gusts over 80 km/h in the mountains and rain on the Caribbean side. Today's gusts are forecast a bit stronger, up to about 90 km/h in the north (yesterday about 80). The marine forecast now has a light west-northwest breeze offshore late Wednesday night. The European ensemble's second weak low near Panama around Dec 19 is gone; only the Dec 15 one remains. Rain chances at Nosara are still tiny. Temperatures are about the same (Nicoya 35.0°C forecast, Liberia 36°C).",
+  "practical": "Surf the mornings. Wednesday looks best with the longer-period southwest swell and strong offshore trades, and today is good too. Outdoor plans are fine all week, just keep them early or late and drink water. It's windy and dry, so no burning and tie down anything loose. Boats and paddlers: rough water toward Papagayo all week, roughest Friday through Saturday night. If you're heading to the Caribbean side this weekend, pack rain gear.",
+  "alerts": [
+    {
+      "name": "IMN today: windy country-wide, gusts up to about 90 km/h in the north, strong gusts in Guanacaste (no active Guanacaste warning; latest IMN warning Dec 6 was for the Central/South Pacific)",
+      "url": "https://www.imn.ac.cr/web/imn/avisos-meteorologicos"
+    },
+    {
+      "name": "NHC Papagayo: NE–E trades 20–25 kt today–Wed and Thu night–Sat, up to 25 kt Sat night; seas up to 7–11 ft (no gale warning)",
+      "url": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml"
+    }
+  ],
+  "sources": [
+    {
+      "name": "IMN regional forecast (Tue Dec 8)",
+      "url": "https://www.imn.ac.cr/web/imn/reporte-pronostico-regional"
+    },
+    {
+      "name": "IMN weekly outlook (Dec 7–13)",
+      "url": "https://www.imn.ac.cr/web/imn/tendencia-semanal"
+    },
+    {
+      "name": "IMN sub-seasonal outlook (Dec 7 – Jan 3)",
+      "url": "https://www.imn.ac.cr/pronostico-subestacional"
+    },
+    {
+      "name": "IMN avisos (latest Dec 6)",
+      "url": "https://www.imn.ac.cr/web/imn/avisos-meteorologicos"
+    },
+    {
+      "name": "NHC East Pacific Tropical Weather Outlook (regular season ended Nov 30)",
+      "url": "https://www.nhc.noaa.gov/text/MIATWOEP.shtml"
+    },
+    {
+      "name": "NHC East Pacific 7-day outlook graphic",
+      "url": "https://www.nhc.noaa.gov/xgtwo/two_pac_7d0.png"
+    },
+    {
+      "name": "NHC Offshore Waters OFFPZ8 / PMZ111, PMZ113 Papagayo, PMZ115 (1:49 a.m. PST Dec 8)",
+      "url": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml"
+    },
+    {
+      "name": "NOAA CPC Global Tropics Hazards discussion (Dec 1, valid Dec 9–22; new issue due today ~12:30 p.m. CR)",
+      "url": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghazards/index.php"
+    },
+    {
+      "name": "Tropical Tidbits model maps (00z Dec 8)",
+      "url": "https://www.tropicaltidbits.com/analysis/models/"
+    }
+  ],
+  "modelsInspected": [
+    "ECMWF EPS mean 00z Dec 8: 850 hPa wind/MSLP (f000–f336) and 24-h precip (f024–f360), East Pacific; Nosara pixel sample all frames",
+    "GEFS mean 00z Dec 8: 850 hPa wind/MSLP (f000–f336) and 24-h precip (f024–f360), East Pacific; Nosara pixel sample all frames",
+    "AIFS-ENS mean 00z Dec 8: 850 hPa wind/MSLP (f000–f336) and 24-h precip (f024–f360), East Pacific; Nosara pixel sample all frames",
+    "GFS deterministic 00z Dec 8: 850 hPa wind/MSLP (f000–f336) and 24-h precip (context)",
+    "ECMWF deterministic 00z Dec 8: 850 hPa wind/MSLP and 24-h precip, 12-hourly frames f024–f240 (context)"
+  ]
+}
