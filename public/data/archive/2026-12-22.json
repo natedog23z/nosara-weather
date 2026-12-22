@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-22",
+  "location": "Nosara, Guanacaste, Costa Rica",
+  "timezone": "America/Costa_Rica",
+  "updatedLocal": "2026-12-22T06:00:00-06:00",
+  "takeaway": "Sunny, hot, and completely dry today with inland Guanacaste climbing to around 37°C as weekend trade winds fade. Expect a calm, light-wind lull Wednesday and Christmas Eve before a strong new Caribbean trade-wind surge — officially named cold front #9 by Costa Rica's weather service — ramps up Christmas Day and roars across Guanacaste Friday night through Sunday (Dec 26–27). Nosara stays rain-free through at least Jan 6. Surf winds: clean morning windows today on the lingering 19-second west-northwest swell, glassy calm dawns Wed–Thu with possible afternoon sea breeze, then strong offshore trades return for Christmas Day through the weekend alongside a fresh swell.",
+  "periods": [
+    {
+      "label": "Days 1–3 (Tue Dec 22 – Thu Dec 24)",
+      "pattern": "Clear to mostly sunny and bone-dry across Nosara and the Nicoya Peninsula, with only a few passing afternoon clouds. Costa Rica's weather service (IMN) forecasts moderate morning trade winds easing this afternoon and hot, muggy conditions, with inland highs near 37°C in Liberia and Nicoya (lows around 20–22°C). Winds drop into a calm, light-wind lull Wednesday and Christmas Eve (Thursday). Zero rain is expected on the Pacific side.",
+      "implications": "Classic hot dry-season beach weather — knock out strenuous outdoor work or exercise early before the midday heat peaks. Seas north toward Papagayo still have leftover chop this morning before calming down nicely tonight through Christmas Eve, making Wednesday and Thursday prime days for boat trips, fishing, or calm-water outings.",
+      "confidence": "High."
+    },
+    {
+      "label": "Days 4–7 (Fri Dec 25 – Mon Dec 28)",
+      "pattern": "A major weather shift arrives on Christmas Day as cold front #9 pushes into the Caribbean and strong high pressure builds over the US Gulf Coast. All major weather ensembles agree on a sharp surge of Caribbean trade winds starting Friday, peaking near gale-force around Papagayo Friday night through Saturday night, and staying brisk Sunday into Monday Dec 28. IMN expects wind gusts near 110 km/h in the Guanacaste mountains and scattered showers on the Caribbean side, while Nosara stays completely sunny, dry, and very windy.",
+      "implications": "Secure loose patio furniture, shade sails, and outdoor gear by Christmas Eve night or Christmas morning. Boating north of Nosara turns rough and hazardous Friday afternoon through Sunday, with steep offshore seas. On land, expect dusty roads and blustery dry wind — great for knocking down the afternoon heat, less pleasant for beach umbrellas.",
+      "confidence": "High on dry skies and the strong Dec 25–28 trade-wind surge."
+    },
+    {
+      "label": "Days 8–15 (Tue Dec 29 – Tue Jan 5)",
+      "pattern": "The strong Christmas weekend winds ease back to steady, manageable east-northeast dry-season trade winds from Tuesday Dec 29 through New Year's Eve, New Year's Day, and into early January. Every 15-day ensemble rain outlook keeps Nosara and the Nicoya Peninsula virtually bone-dry through at least Jan 6. IMN's new four-week outlook (Dec 28 – Jan 24) keeps the North Pacific very dry, with late-December winds briefly tempering the heat before temperatures climb 2 to 3.5°C above average starting Jan 4.",
+      "implications": "Ideal, predictable dry-season weather for New Year's week: sunny skies, pleasant breezes, no rain worries, and much calmer water for boating compared to Christmas weekend.",
+      "confidence": "High on completely dry conditions and trades easing after Dec 28. Moderate on exact daily breeze strength around New Year's."
+    }
+  ],
+  "surfWinds": {
+    "regime": "Light-wind transition today into a calm mid-week lull Wednesday and Christmas Eve (glassy dawns, possible afternoon sea breeze), followed by strong Caribbean trade offshore roaring back Christmas Day through Monday Dec 28.",
+    "detail": "The US marine forecast (issued about 2:07 a.m. Costa Rica time Tuesday) shows northeast to east trades starting at 25 knots near Papagayo this morning, easing to 15–20 knots this afternoon and 10–15 knots tonight through Thursday. Directly off Nicoya, open-ocean winds are northwest to north around 10 knots this morning before turning light and variable under 5 knots later today and Wednesday, then light northwest to north around 10 knots Thursday. That means Nicaragua still sees steady offshore flow today — a good quality signal for clean morning windows at Nosara — while light-wind conditions Wednesday and Thursday favor glassy early mornings rather than guaranteed all-day offshore, since an afternoon sea breeze can add texture. On Christmas Day, strong Caribbean trades return: Papagayo jumps to 20–25 knots Friday and peaks at 25–30 knots Friday night and Saturday, while Nicoya offshore waters turn northeast at 10–15 knots. Nicaragua will be howling offshore all day Friday–Sunday, which points to crisp offshore mornings at Nosara (potentially holding well into the afternoon when the surge peaks), though exposed spots can turn blustery. Open-ocean swell (not beach face height): the long-period west-northwest swell holds at 4–6 ft and 19 seconds today, gradually easing to 3–5 ft at 17–18 seconds Wednesday and 3–5 ft at 15 seconds Thursday, before a fresh 5–7 ft west-northwest swell at 12–14 seconds arrives Friday and builds to 6–9 ft northwest-to-north swell at 11–12 seconds Saturday.",
+    "bestWindows": "Tue Dec 22: early morning dawn patrol for clean faces on the lingering 19-second west-northwest swell before afternoon texture creeps in. Wed Dec 23 – Thu Dec 24: dawn patrol through mid-morning for glassy, light-wind sessions on mellow long-period swell before afternoon sea breezes develop. Fri Dec 25 – Mon Dec 28: strong offshore trades pair with the fresh Christmas swell — Friday morning and Saturday/Sunday mornings look cleanest before winds turn gusty.",
+    "confidence": "High on glassy mid-week mornings and the strong offshore return Dec 25–28. Moderate on how quickly afternoon sea breezes develop today through Thursday."
+  },
+  "gyreWatch": {
+    "status": "Not expected. Watch only, very low risk. No prolonged rainy spell in sight for Nosara.",
+    "possibleTiming": "Nothing organized through at least Jan 6. The US hurricane center's regular East Pacific tropical outlooks ended Nov 30, and no tropical disturbances are forming near Central America.",
+    "supporting": "Only brief light northwest-to-southwest open-ocean breezes off Nicoya during Wednesday's lull and routine distant showers far out over the open equatorial Pacific well south of Costa Rica.",
+    "conflicting": "Dry Caribbean trade winds blow east to west across Costa Rica for the next two weeks, punctuated by a major trade-wind surge Dec 25–28 — the exact opposite of the sustained southwest Pacific flow needed for a prolonged rainy spell. All three major 15-day ensemble rain outlooks keep Nosara near zero rain through Jan 6, IMN's new four-week outlook calls for very dry North Pacific conditions into January, and strong El Niño remains the dominant large-scale driver."
+  },
+  "whatChanged": "Costa Rica's weather service (IMN) officially named the Christmas Day–weekend wind surge as cold front #9 in its updated weekly outlook, warning of gusts near 110 km/h in the Guanacaste mountains. The US marine forecast also bumped the Friday night–Saturday Papagayo peak slightly stronger (25–30 knots, near gale-force) with larger offshore seas alongside Saturday's fresh swell. IMN also published a new four-week outlook (Dec 28 – Jan 24) confirming very dry North Pacific weather into January and warmer-than-normal temperatures (+2 to 3.5°C) starting Jan 4. Nosara's rain-free window now extends cleanly through Jan 6.",
+  "practical": "Plan boating or calm-water outings for Wednesday or Christmas Eve while winds are light. For surfing, hit dawn patrol today through Thursday for glassy faces on the long-period swell, then enjoy clean offshore mornings as the fresh Christmas swell fills in Friday–Sunday. Tie down loose outdoor items before Christmas Day afternoon when the strong, dusty Guanacaste winds arrive, and expect hot 37°C inland afternoons today through Thursday.",
+  "alerts": [
+    "No new IMN active weather advisory issued since Dec 18 (the previous wind advisory covered last weekend's surge), though IMN's weekly outlook flags cold front #9 starting Fri Dec 25 with gusts near 110 km/h in the Guanacaste mountains.",
+    "US marine forecast flags near gale-force winds (25–30 knots) and rough 9–14 ft seas near the Gulf of Papagayo Fri night through Sat Dec 26."
+  ],
+  "sources": [
+    {
+      "name": "IMN Regional Forecast (Dec 22)",
+      "url": "https://www.imn.ac.cr/web/imn/reporte-pronostico-regional"
+    },
+    {
+      "name": "IMN Weekly Tendency (Dec 21–27)",
+      "url": "https://www.imn.ac.cr/web/imn/tendencia-semanal"
+    },
+    {
+      "name": "IMN Sub-seasonal Outlook (Dec 28 – Jan 24)",
+      "url": "https://www.imn.ac.cr/pronostico-subestacional"
+    },
+    {
+      "name": "IMN Weather Advisories",
+      "url": "https://www.imn.ac.cr/web/imn/avisos-meteorologicos"
+    },
+    {
+      "name": "NHC East Pacific Marine Forecast (OFFPZ8 / PMZ113 & PMZ115)",
+      "url": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml"
+    },
+    {
+      "name": "NHC East Pacific Tropical Weather Outlook (off-season)",
+      "url": "https://www.nhc.noaa.gov/text/MIATWOEP.shtml"
+    },
+    {
+      "name": "NOAA CPC Global Tropics Hazards (Dec 15 discussion)",
+      "url": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghazards/index.php"
+    },
+    {
+      "name": "Tropical Tidbits Model Maps (EPS, GEFS, AIFS-ENS, ECMWF, GFS)",
+      "url": "https://www.tropicaltidbits.com/analysis/models/"
+    }
+  ],
+  "modelsInspected": [
+    "ECMWF EPS 00Z Dec 22 (850 hPa wind/MSLP f048, f096, f120, f240, f336; 15-day total precip f360 to Jan 6)",
+    "GEFS 00Z Dec 22 (850 hPa wind/MSLP f096, f240; 15-day total precip f360 to Jan 6)",
+    "AIFS-ENS 00Z Dec 22 (850 hPa wind/MSLP f096, f240; 15-day total precip f360 to Jan 6)",
+    "ECMWF Deterministic 00Z Dec 22 (850 hPa wind/MSLP f048)",
+    "GFS Deterministic 06Z Dec 22 (850 hPa wind/MSLP f090)"
+  ]
+}
