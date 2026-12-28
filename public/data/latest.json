@@ -1,57 +1,57 @@
 {
-  "id": "2026-12-27",
+  "id": "2026-12-28",
   "location": "Nosara, Guanacaste, Costa Rica",
   "timezone": "America/Costa_Rica",
-  "updatedLocal": "2026-12-27T06:00:00-06:00",
-  "takeaway": "Another sunny, dry, windy day. Strong holiday trade winds hold today and only ease slowly this week, with no rain for Nosara through at least Jan 10. Inland it's hot but breezy (Nicoya about 35°C). Surf winds: solid Caribbean offshore again today on a fading north-northwest swell. Mornings stay clean all week, and the gustiest part is now forecast to last through New Year's Eve.",
+  "updatedLocal": "2026-12-28T06:05:00-06:00",
+  "takeaway": "Sunny, dry and still breezy, but the gusts are easing from the weekend's peak. No rain for Nosara through at least Jan 11. It stays hot inland (Nicoya about 35°C). Surf winds: Caribbean offshore continues, cleanest at dawn through late morning, on a smaller north-northwest swell. New this morning: a second burst of strong trades is forecast up at Papagayo from New Year's Eve night into Jan 1–2.",
   "periods": [
     {
-      "label": "Days 1–3 (Sun Dec 27 – Tue Dec 29)",
-      "pattern": "High pressure parked over northern Central America keeps strong northeast-to-east trade winds blowing across Costa Rica. Skies stay clear and sunny over Nosara and the Nicoya Peninsula. Costa Rica's weather service (IMN) puts today's gusts at 40–60 km/h in parts of the North Pacific, and up to 70–95 km/h in the windiest spots and the northern mountains. Highs run near 35°C in Nicoya and Liberia, with lows around 20–21°C. The few showers around stay on the Caribbean side and in the northern mountains.",
-      "implications": "Keep loose patio gear and shade sails tied down, skip any open burning (high fire risk), and expect dusty roads and rough boating north toward Papagayo. Afternoons are hot, but the wind keeps them bearable.",
+      "label": "Days 1–3 (Mon Dec 28 – Wed Dec 30)",
+      "pattern": "High pressure over the Caribbean keeps northeast-to-east trade winds blowing across Costa Rica, but Costa Rica's weather service (IMN) says the strongest gusts are dropping off noticeably from today. The North Pacific stays mostly clear and windy, with highs near 35°C in Nicoya and 34°C in Liberia and lows around 21°C. A bit more moisture reaches the Caribbean side, so scattered showers stay over there and in the northern mountains, not here.",
+      "implications": "Good beach and outdoor days. Still breezy enough to keep loose gear tied down, and fire risk stays high, so no open burning. Mid-day is hot; the breeze helps.",
       "confidence": "High."
     },
     {
-      "label": "Days 4–7 (Wed Dec 30 – Sat Jan 2)",
-      "pattern": "Trades stay brisk up north at Papagayo through New Year's Eve, then slowly settle. Near Nosara the open-ocean breeze drops to light by midweek. IMN's longer outlooks hint at another cold push around the turn of the year. For us that mostly means a bit more breeze and slightly cooler nights, not rain. Skies stay sunny and dry.",
-      "implications": "Great weather for New Year's Eve and New Year's Day outdoor plans: dry, sunny, breezy evenings. It's still choppy offshore up north if you're boating.",
-      "confidence": "High on dry skies; moderate on exactly when the winds ease and how much the next cold push adds."
+      "label": "Days 4–7 (Thu Dec 31 – Sun Jan 3)",
+      "pattern": "Another cold push off to the north rebuilds pressure in the Caribbean. The US marine forecast brings strong northeast winds back to the Papagayo area from Thursday night through at least Friday night (Jan 1). Near Nosara the open-ocean breeze stays lighter, mostly light-to-moderate from the north-northeast. Skies stay sunny and dry.",
+      "implications": "New Year's Eve and New Year's Day look dry and sunny, with breezier evenings again from Thursday night. Expect rough water north toward Papagayo if you're boating.",
+      "confidence": "High on dry skies; moderate on how much of the renewed wind reaches Nosara itself."
     },
     {
-      "label": "Days 8–15 (Sun Jan 3 – Sun Jan 10)",
-      "pattern": "Classic dry season. All three main 15-day outlooks show gentler east-northeast trades from about Jan 5–10 and keep Nosara almost completely dry (well under a quarter inch total through Jan 10). The heavy rain totals stay on the Caribbean side. IMN expects very dry Pacific conditions the first week of January and afternoons 2–3.5°C hotter than normal from Jan 4.",
-      "implications": "Wall-to-wall sun, lighter breezes, calmer seas, and hotter afternoons. Plan hard outdoor efforts for early morning, and stay on top of hydration and fire caution.",
-      "confidence": "High on dry skies; moderate on how light the afternoon breezes get."
+      "label": "Days 8–15 (Mon Jan 4 – Mon Jan 11)",
+      "pattern": "Peak dry season. All three main 15-day outlooks keep the easterly trades going but gentler by about Jan 7–11, and keep Nosara essentially dry (well under a quarter inch in total through Jan 11). The rain totals stay on the Caribbean slope. IMN's four-week outlook calls for very dry conditions on the Pacific side through Jan 10 and dry nationwide through Jan 24, with afternoons 2–2.5°C hotter than normal.",
+      "implications": "Wall-to-wall sun, lighter breezes and hotter afternoons. Do hard outdoor efforts early, stay on top of hydration, and keep up fire caution.",
+      "confidence": "High on dry skies; moderate on how light the breezes get late in the period."
     }
   ],
   "surfWinds": {
-    "regime": "Caribbean trade offshore. It's strong today, eases to moderate-to-light offshore mornings Mon Dec 28 – Fri Jan 1, then turns to lighter offshore mornings with possible afternoon sea-breeze texture Jan 2–10.",
-    "detail": "Dry northeast trades are firmly in charge. Up at Papagayo, the US marine forecast has 20–30 knot northeast winds today and 20–25 knots every day through Thursday night (Dec 31), a day longer than yesterday's forecast. Off the Nicoya coast, open-ocean winds blow from the north to northeast at 15–20 knots today, easing to 10–15 knots tonight and Monday and about 10 knots Tuesday–Wednesday. By Wednesday night they're light and variable, which does not mean glassy offshore. Nicaragua should keep blowing offshore all day through midweek. That's a good sign for clean Nosara mornings, but Nosara itself won't necessarily stay offshore all day once the local breeze drops. Open-ocean swell (not wave height at the beach): about 6–9 ft from the north-northwest at 12 seconds today, 5–7 ft Monday, 4–6 ft Tuesday, then 3–5 ft Wednesday–Thursday with a slightly longer period (13–14 seconds) late Thursday.",
-    "bestWindows": "Today (Sun Dec 27): offshore all morning and likely into the afternoon, gusty at exposed peaks, on the biggest swell of the week. Mon Dec 28 – Tue Dec 29: dawn to late morning cleanest, with less gust and a smaller swell. Wed Dec 30 – Fri Jan 1: early mornings best. Watch for afternoon texture as the local breeze goes light. Jan 2–10: glassy dawn sessions, then possible light onshore texture after midday.",
-    "confidence": "High through Tuesday; moderate from midweek on, when the local breeze weakens."
+    "regime": "Caribbean trade offshore. Moderate offshore mornings Mon Dec 28 – Thu Dec 31, a renewed push of trades from New Year's Eve night into Jan 1–2, then lighter offshore mornings with possible afternoon texture Jan 4–11.",
+    "detail": "Dry northeast trades stay in charge. At Papagayo the US marine forecast has 20–25 knot northeast winds today and Tuesday (up to 25 knots Tuesday night), 15–20 knots Wednesday–Thursday, then back to 20–25 knots Thursday night through Friday night. That renewed burst is new since yesterday. Off the Nicoya coast, open-ocean winds are north at 10–15 knots today, about 10 knots Tuesday–Wednesday, light and variable Wednesday night–Thursday (light and variable is not glassy offshore), then northeast about 10 knots Friday. Nicaragua should blow offshore all day most of this week, a good sign for clean Nosara mornings, but Nosara won't necessarily stay offshore all day. Open-ocean swell (not wave height at the beach): about 6–8 ft from the north at 11 seconds today, 5–7 ft from the northwest Tuesday, 4–6 ft Wednesday, then a smaller southwest-to-west swell, 3–6 ft at about 11 seconds, Thursday–Friday.",
+    "bestWindows": "Mon Dec 28 – Tue Dec 29: dawn to late morning cleanest, still some gust at exposed peaks. Wed Dec 30 – Thu Dec 31: early mornings best; watch for afternoon texture when the local breeze goes light Wednesday night–Thursday. Fri Jan 1 – Sat Jan 2: offshore likely firms up again, mornings cleanest and possibly holding longer. Jan 4–11: glassy dawn sessions, then possible light onshore texture after midday.",
+    "confidence": "High through Tuesday; moderate from midweek, when local winds go light before the next push."
   },
   "gyreWatch": {
     "status": "Not expected (watch only, very low risk). No prolonged rainy spell in sight for Nosara.",
-    "possibleTiming": "Nothing organized through at least Jan 10. The East Pacific hurricane season outlooks ended Nov 30, and nothing is forming near Central America.",
-    "supporting": "Only routine distant showers well south over the open equatorial Pacific, and a gentle easing of the trades around Jan 5–10.",
-    "conflicting": "For two weeks, dry trade winds blow from the Caribbean side across Costa Rica. That's the opposite of the steady southwest Pacific flow a long rainy spell needs. All three 15-day rain outlooks keep Nosara nearly dry and put the rain on the Caribbean slope. IMN's four-week outlook calls for below-normal rain nationwide through Jan 24, with the Pacific very dry."
+    "possibleTiming": "Nothing organized through at least Jan 11. The East Pacific hurricane season is over and nothing is forming near Central America.",
+    "supporting": "Only routine showers far to the south over the open equatorial Pacific, and a gentle easing of the trades around Jan 7–11.",
+    "conflicting": "Dry trade winds keep blowing from the Caribbean side across Costa Rica for the next two weeks. That's the opposite of the steady southwest Pacific flow a long rainy spell needs. All three 15-day rain outlooks keep Nosara nearly dry and put the rain on the Caribbean slope. IMN's four-week outlook calls for no extreme events and below-normal rain through Jan 24."
   },
-  "whatChanged": "Brisk Papagayo winds now last through Thursday night (Dec 31) instead of easing after Wednesday. Inland heat ticked back up a bit (Nicoya's forecast high is 35.3°C, up from 34.5°C yesterday). IMN's outlooks now mention another cold push around the turn of the year, which would mostly bring more breeze and slightly cooler nights here. The dry streak now runs through at least Jan 10 on all three main outlooks, and IMN's four-week outlook keeps the country drier than normal through Jan 24.",
-  "practical": "Tie things down and skip open burning while the wind blows (at least through New Year's). Surfers: today is the best combination of offshore wind and swell. After that, go early each day as the swell fades and the local breeze softens. New Year's plans look dry and sunny. Expect hotter afternoons from about Jan 4.",
+  "whatChanged": "The US marine forecast now brings a second burst of strong trades to Papagayo from Thursday night (Dec 31) through at least Friday night (Jan 1), instead of a steady easing. IMN says today's gusts are much weaker than over the weekend, and the windy-weather advisory covered only through this morning. The swell is now smaller and turns to a small southwest-to-west swell late week. The dry streak now runs through at least Jan 11 on all three main outlooks.",
+  "practical": "Surf early: dawn to late morning is the reliable clean window all week, on a fading swell. Plan for breezier evenings again from New Year's Eve night. Keep things tied down and skip open burning. New Year's plans look dry and sunny, and afternoons get hotter from about Jan 4.",
   "alerts": [
-    "IMN weather advisory (updated Dec 26): windy pattern through the weekend from cold push #9. High pressure keeps accelerated trade winds blowing, with gusts up to 70–95 km/h in the North Pacific and northern mountains today. High fire-spread risk for open burns."
+    "IMN weather advisory (Dec 27): windy pattern Sunday into the first half of Monday after cold push #9, with accelerated trade winds across the country. No new advisory posted yet this morning. Fire-spread risk stays high for open burns."
   ],
   "sources": [
     {
-      "name": "IMN Regional Forecast (Dec 27)",
+      "name": "IMN Regional Forecast (Dec 28)",
       "url": "https://www.imn.ac.cr/web/imn/reporte-pronostico-regional"
     },
     {
-      "name": "IMN Weather Advisories (Dec 26)",
+      "name": "IMN Weather Advisories (Dec 27)",
       "url": "https://www.imn.ac.cr/web/imn/avisos-meteorologicos"
     },
     {
-      "name": "IMN Weekly Outlook",
+      "name": "IMN Weekly Outlook (older issue)",
       "url": "https://www.imn.ac.cr/web/imn/tendencia-semanal"
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://www.imn.ac.cr/pronostico-subestacional"
     },
     {
-      "name": "NHC Offshore Marine Forecast (Papagayo & Costa Rica, Dec 26 6:15 PM PST)",
+      "name": "NHC Offshore Marine Forecast (Papagayo & Costa Rica, Dec 28 12:24 AM PST)",
       "url": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml"
     },
     {
@@ -76,10 +76,10 @@
     }
   ],
   "modelsInspected": [
-    "ECMWF EPS 00Z Dec 27 (850 hPa wind/MSLP f048/f144/f240/f336 + total precip to 06Z Jan 10)",
-    "GEFS 00Z Dec 27 (850 hPa wind/MSLP f048/f144/f240/f336 + total precip to 06Z Jan 11)",
-    "AIFS-ENS 00Z Dec 27 (850 hPa wind/MSLP f048/f144/f240/f336 + total precip to 06Z Jan 10)",
-    "ECMWF Det 00Z Dec 27 (850 hPa wind/MSLP early frames + total precip to 06Z Jan 4)",
-    "GFS Det 00Z Dec 27 (850 hPa wind/MSLP early frames)"
+    "ECMWF EPS 00Z Dec 28 (850 hPa wind/MSLP f048/f144/f240/f336 + total precip to 06Z Jan 11)",
+    "GEFS 00Z Dec 28 (850 hPa wind/MSLP f048/f144/f240/f336 + total precip to 06Z Jan 12)",
+    "AIFS-ENS 00Z Dec 28 (850 hPa wind/MSLP f048/f144/f240/f336 + total precip to 06Z Jan 11)",
+    "ECMWF Det 00Z Dec 28 (850 hPa wind/MSLP early frames + total precip to 06Z Jan 5)",
+    "GFS Det 00Z Dec 28 (850 hPa wind/MSLP early frames)"
   ]
 }
